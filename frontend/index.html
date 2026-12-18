@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kakeibo AI — Mindful Finance</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">家計簿</span>
+          <div>
+            <div class="brand-title">Kakeibo AI</div>
+            <div class="brand-sub" id="mode-badge">Mock Mode</div>
+          </div>
+        </div>
+        <nav class="nav-list">
+          <button class="nav-btn is-active" data-page="dashboard">Dashboard</button>
+          <button class="nav-btn" data-page="journal">Journal</button>
+          <button class="nav-btn" data-page="insights">AI Insights</button>
+          <button class="nav-btn" data-page="coach">Kakeibo Coach</button>
+          <button class="nav-btn" data-page="purchase">Before You Spend</button>
+          <button class="nav-btn" data-page="reflection">Monthly Reflection</button>
+        </nav>
+        <div class="sidebar-footer">
+          <label for="month-picker">Month</label>
+          <input id="month-picker" type="month" value="2026-12" />
+        </div>
+      </aside>
+
+      <div class="main-wrap">
+        <header class="topbar">
+          <h1 id="page-title">Dashboard</h1>
+          <div class="topbar-actions">
+            <span class="source-pill" id="api-status">Ready</span>
+          </div>
+        </header>
+        <main id="app-content" class="content" aria-live="polite"></main>
+      </div>
+    </div>
+  </body>
+</html>

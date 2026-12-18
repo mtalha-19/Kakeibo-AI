@@ -1,20 +1,20 @@
-from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
-
-CENT = Decimal("0.01")
+﻿from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 
 
-def to_cents(amount: int | float | str | Decimal) -> int:
+def to_cents(value) -> int:
+    if isinstance(value, bool):
+        raise ValueError("Amount must be a valid number")
     try:
-        dec = amount if isinstance(amount, Decimal) else Decimal(str(amount))
-    except (InvalidOperation, ValueError) as exc:
-        raise ValueError("Invalid monetary amount") from exc
-
-    if not dec.is_finite():
-        raise ValueError("Monetary amount must be finite")
-
-    scaled = (dec * 100).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
-    return int(scaled)
+        amount = Decimal(str(value))
+    except (InvalidOperation, TypeError, ValueError):
+        raise ValueError("Amount must be a valid number")
+    if not amount.is_finite():
+        raise ValueError("Amount must be a finite number")
+    quantized = amount.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if quantized != amount:
+        raise ValueError("Amount may have at most 2 decimal places")
+    return int(quantized * 100)
 
 
 def from_cents(cents: int) -> float:
-    return float((Decimal(cents) / 100).quantize(CENT, rounding=ROUND_HALF_UP))
+    return float((Decimal(cents) / Decimal(100)).quantize(Decimal("0.01")))
