@@ -7,7 +7,7 @@ PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY,
-    currency TEXT NOT NULL DEFAULT 'USD'
+    currency TEXT NOT NULL DEFAULT 'PKR'
 );
 
 CREATE TABLE IF NOT EXISTS budgets (
@@ -47,7 +47,7 @@ CREATE TABLE IF NOT EXISTS purchase_decisions (
     FOREIGN KEY(user_id) REFERENCES users(id)
 );
 
-INSERT OR IGNORE INTO users (id, currency) VALUES (1, 'USD');
+INSERT OR IGNORE INTO users (id, currency) VALUES (1, 'PKR');
 """
 
 

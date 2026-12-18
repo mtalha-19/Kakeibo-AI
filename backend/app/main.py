@@ -13,6 +13,7 @@ from backend.app.routes.budget import router as budget_router
 from backend.app.routes.dashboard import router as dashboard_router
 from backend.app.routes.decisions import router as decisions_router
 from backend.app.routes.health import router as health_router
+from backend.app.routes.settings import router as settings_router
 from backend.app.routes.transactions import router as transactions_router
 
 
@@ -70,6 +71,7 @@ app.include_router(budget_router)
 app.include_router(dashboard_router)
 app.include_router(ai_router)
 app.include_router(decisions_router)
+app.include_router(settings_router)
 
 frontend_dir: Path = BASE_DIR / "frontend"
 if frontend_dir.exists():

@@ -21,7 +21,7 @@ def seed_demo_data(user_id: int = 1) -> dict:
     conn = get_connection()
     try:
         conn.execute(
-            "INSERT OR IGNORE INTO users (id, currency) VALUES (?, 'USD')",
+            "INSERT OR IGNORE INTO users (id, currency) VALUES (?, 'PKR')",
             (user_id,),
         )
 
