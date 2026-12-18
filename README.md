@@ -9,6 +9,30 @@ It combines AI-powered financial insights, expense tracking, and reflective spen
 
 ---
 
+## 🤝 Powered by DNotifier
+
+We are proud to integrate **DNotifier** into Kakeibo AI.
+
+DNotifier provides AI infrastructure designed to help developers build intelligent applications through capabilities such as:
+
+- AI agent orchestration.
+- Real-time messaging.
+- Multi-model AI routing.
+- Semantic memory.
+- AI workflow coordination.
+
+In Kakeibo AI, DNotifier supports our AI-powered financial intelligence experience, helping us bring intelligent financial analysis and personalized assistance into one application.
+
+**Explore DNotifier:**
+
+- 🌐 Official Website: https://www.dnotifier.com
+- 💻 GitHub Organization: https://github.com/dnotifier-ai
+- 📚 Documentation: https://dnotifier.gitbook.io/product-docs
+
+We appreciate the DNotifier team for making AI infrastructure accessible to developers and enabling experimentation with intelligent applications.
+
+---
+
 ## 🌸 The Idea Behind Kakeibo
 
 Traditional budgeting focuses on tracking numbers. Kakeibo goes a step further by encouraging people to reflect on their spending decisions.
@@ -95,8 +119,6 @@ A monthly review of:
 
 ## 🏷️ The Four Kakeibo Categories
 
-Kakeibo AI organizes expenses into four traditional categories:
-
 | Category | Description | Examples |
 |---|---|---|
 | Needs | Essential expenses | Rent, groceries, electricity |
@@ -115,7 +137,7 @@ Kakeibo AI organizes expenses into four traditional categories:
 | Backend | Python, FastAPI |
 | Data Validation | Pydantic |
 | Database | SQLite |
-| AI Integration | DNotifier |
+| AI Infrastructure | DNotifier |
 | Configuration | Python dotenv |
 
 ---
@@ -139,7 +161,7 @@ Kakeibo AI organizes expenses into four traditional categories:
        SQLite   Financial  AI Services
        Database Calculations   |
                                v
-                          DNotifier
+                           DNotifier
                                |
                 +--------------+--------------+
                 |              |              |
@@ -192,15 +214,11 @@ kakeibo-ai/
 └── README.md
 ```
 
-*The structure may evolve during development.*
-
 ---
 
 ## ⚙️ Getting Started
 
 ### Prerequisites
-
-Make sure you have installed:
 
 - Python 3.10 or later.
 - Git.
@@ -222,7 +240,7 @@ cd backend
 python -m venv venv
 ```
 
-Activate the virtual environment.
+Activate the environment.
 
 **Windows:**
 ```bash
@@ -242,26 +260,22 @@ pip install -r requirements.txt
 
 ### 3. Configure Environment Variables
 
-Create a `.env` file in the backend directory and configure the credentials required by the verified DNotifier integration.
-
-Example:
+Create a `.env` file in the backend directory:
 
 ```env
 DNOTIFIER_APP_ID=your_app_id
-DNOTIFIER_APP_SECRET=your_app_secret
+DNOTIFIER_SECRET=your_app_secret
 ```
 
 Never commit your actual `.env` file to GitHub.
 
 ### 4. Run the Backend
 
-From the backend directory:
-
 ```bash
 uvicorn app.main:app --reload
 ```
 
-Open the API documentation:
+API documentation:
 
 ```text
 http://127.0.0.1:8000/docs
@@ -271,13 +285,9 @@ http://127.0.0.1:8000/docs
 
 Open `frontend/index.html` in your browser, or use the VS Code Live Server extension.
 
-*Adjust these commands if the final project structure or application entry point differs.*
-
 ---
 
 ## 🔌 API Endpoints
-
-The planned API interface includes:
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -293,28 +303,28 @@ The planned API interface includes:
 | GET | `/reflection/monthly` | Generate monthly reflection |
 | GET | `/health` | Check backend health |
 
-*These are planned API contracts; endpoint availability depends on the implemented backend.*
+*Endpoint availability depends on the implemented backend.*
 
 ---
 
 ## 🧠 How AI Is Used
 
-Kakeibo AI uses DNotifier to power its intelligent financial assistance.
+Kakeibo AI uses DNotifier as its AI infrastructure integration.
 
-AI functionality is designed around three core components:
+Our AI functionality is designed around three core components:
 
 - **Expense Intelligence:** Suggests appropriate spending categories.
 - **Financial Behaviour Analyst:** Identifies patterns and generates financial observations.
 - **Kakeibo Coach:** Provides reflective financial guidance and saving suggestions.
 
-Financial calculations, balances, and budget checks are handled by deterministic application logic rather than relying on AI-generated arithmetic.
+Financial calculations, balances, budget checks, and purchase recommendations are handled by deterministic application logic rather than relying on AI-generated arithmetic.
 
 ---
 
 ## 🔐 Security and Privacy
 
 - API credentials are stored in environment variables.
-- Sensitive credentials must never be exposed in frontend JavaScript.
+- Sensitive credentials are never exposed in frontend JavaScript.
 - Financial calculations are handled by application logic.
 - AI recommendations are advisory, not financial decisions.
 - User financial data should be handled responsibly.
@@ -334,8 +344,6 @@ Financial calculations, balances, and budget checks are handled by deterministic
 
 ## 🚀 Future Scope
 
-Potential improvements include:
-
 - Multi-user authentication.
 - Urdu language support.
 - More advanced financial analytics.
@@ -345,6 +353,18 @@ Potential improvements include:
 - Exportable monthly reports.
 - Mobile-friendly Progressive Web App.
 - Personalized financial behaviour trends.
+
+---
+
+## 🙌 Acknowledgements
+
+Special appreciation to the **DNotifier team** for providing AI infrastructure that supports developers in building intelligent applications.
+
+Explore their work:
+
+**[DNotifier on GitHub](https://github.com/dnotifier-ai)**
+
+**[Official DNotifier Website](https://www.dnotifier.com)**
 
 ---
 
